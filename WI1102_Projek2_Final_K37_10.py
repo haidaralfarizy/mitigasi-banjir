@@ -7,14 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/198MAH8aCBZxIkFasHxFK-puB0U19Sc71
 """
 
-from google.colab import drive
-drive.mount('/content/drive')
-
-!cp "/content/drive/MyDrive/WI1102_Projek2_Final_K37_10/banjir_jatinangor_1.csv" \
-    "/content/drive/MyDrive/WI1102_Projek2_Final_K37_10/banjir_jatinangor_2.csv" \
-    "/content/drive/MyDrive/WI1102_Projek2_Final_K37_10/banjir_jatinangor_3.csv" \
-    /content/
-
 import csv
 from scipy.stats import spearmanr
 
