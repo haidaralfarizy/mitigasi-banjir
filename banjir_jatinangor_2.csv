@@ -1,0 +1,11 @@
+lokasi,desa,jenis_penyebab,frekuensi_12bln,tinggi_air_cm,drainase,penduduk,curah_hujan_mm
+Jl. Raya Jatinangor,Cibeusi,sumbatan_sampah,8,45,buruk,12000,150
+Jl. Kolonel Ahmad Syam,Cikeruh,drainase_rusak,5,30,sedang,9500,120
+Jl. Cikuda,Cilayung,kapasitas_kurang,6,60,buruk,8000,180
+Jl. Cisitu,Hegarmanah,luapan_sungai,4,80,sedang,7000,200
+Jl. Ciseke,Jatimukti,sedimentasi,3,25,baik,6000,90
+Jl. Hegarmanah,Sayang,sumbatan_sampah,7,35,sedang,11000,140
+Jl. Sayang,Cikeruh,drainase_rusak,2,15,baik,5000,80
+Jl. Cikeruh,Cileles,kapasitas_kurang,9,70,buruk,15000,190
+Jl. Manglayang,Jatiroke,luapan_sungai,5,55,baik,6500,130
+Jl. Kampung Cibeusi,Cibeusi,sedimentasi,6,40,buruk,9000,160

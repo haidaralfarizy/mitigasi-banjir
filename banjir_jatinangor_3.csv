@@ -1,0 +1,11 @@
+lokasi,desa,jenis_penyebab,frekuensi_12bln,tinggi_air_cm,drainase,penduduk,curah_hujan_mm
+Jl. Raya Jatinangor,Cileles,sumbatan_sampah,4,75,buruk,8500,120
+Jl. Raya Cibeusi,Cibeusi,drainase_rusak,2,45,sedang,4200,85
+Jl. Raya Cipacing,Cipacing,kapasitas_kurang,6,110,buruk,12500,160
+Jl. Raya Sayang,Sayang,luapan_sungai,3,90,sedang,6800,140
+Jl. Raya Cimanggu,Cimanggu,sedimentasi,1,35,baik,3100,65
+Jl. Raya Cilayung,Cilayung,sumbatan_sampah,5,120,buruk,9800,175
+Jl. Raya Ciparay,Ciparay,drainase_rusak,3,60,sedang,5500,95
+Jl. Raya Hegarmanah,Hegarmanah,kapasitas_kurang,7,135,buruk,15200,185
+Jl. Raya Cileunyi,Cileunyi,luapan_sungai,2,55,baik,4700,75
+Jl. Raya Tanjungsari,Tanjungsari,sedimentasi,4,85,sedang,7200,130
